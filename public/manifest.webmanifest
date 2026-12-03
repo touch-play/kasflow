@@ -1,0 +1,19 @@
+{
+  "name": "KasFlow — Personal Finance & Budget Tracker",
+  "short_name": "KasFlow",
+  "description": "Aplikasi pencatat keuangan pribadi, budget bulanan, tagihan rutin, dan sinking fund. 100% lokal, privat, gratis selamanya.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#1E8E52",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
